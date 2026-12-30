@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o jumaiya-webview-app.zip
+      - run: unzip -o "$(find . -name '*.zip' | head -n 1)"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
